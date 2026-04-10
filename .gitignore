@@ -1,0 +1,7 @@
+compress
+compress.exe
+*.zip
+.vscode/
+.DS_Store
+*.o
+*.out
